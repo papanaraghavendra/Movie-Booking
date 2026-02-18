@@ -1,0 +1,8 @@
+<svg width="300" height="400" xmlns="http://www.w3.org/2000/svg">
+  <rect width="100%" height="100%" fill="#1a1a1a"/>
+  <rect x="10" y="10" width="280" height="380" fill="none" stroke="#444" stroke-width="2"/>
+  <text x="50%" y="40%" font-family="Arial, sans-serif" font-size="40" fill="#ff4444" text-anchor="middle" font-weight="bold">SALAAR</text>
+  <text x="50%" y="50%" font-family="Arial, sans-serif" font-size="20" fill="#888" text-anchor="middle">CEASEFIRE</text>
+  <circle cx="150" cy="250" r="50" fill="#333"/>
+  <path d="M150 220 L180 280 L120 280 Z" fill="#666"/>
+</svg>

@@ -1,0 +1,7 @@
+<svg width="300" height="450" xmlns="http://www.w3.org/2000/svg">
+  <rect width="100%" height="100%" fill="#1a2a3a"/>
+  <path d="M50 200 L150 100 L250 200" stroke="#fff" stroke-width="5" fill="none"/>
+  <path d="M150 100 L150 300" stroke="#fff" stroke-width="5"/>
+  <text x="50%" y="80%" font-family="Arial, sans-serif" font-size="35" fill="#aaccff" text-anchor="middle" font-weight="bold" style="text-shadow: 0 0 10px #00f">FIGHTER</text>
+  <text x="50%" y="90%" font-family="Arial, sans-serif" font-size="15" fill="#fff" text-anchor="middle">HRITHIK | DEEPIKA</text>
+</svg>

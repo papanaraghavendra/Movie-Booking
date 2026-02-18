@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="300" height="450" viewBox="0 0 300 450">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#1f1c2c"/>
+      <stop offset="1" stop-color="#928dab"/>
+    </linearGradient>
+  </defs>
+  <rect width="300" height="450" fill="url(#bg)"/>
+  <rect x="16" y="16" width="268" height="418" rx="16" ry="16" fill="rgba(255,255,255,0.08)" stroke="rgba(255,255,255,0.2)"/>
+  <circle cx="150" cy="170" r="54" fill="rgba(255,255,255,0.15)"/>
+  <path d="M135 145 L185 170 L135 195 Z" fill="rgba(255,255,255,0.6)"/>
+  <text x="150" y="290" text-anchor="middle" fill="rgba(255,255,255,0.8)" font-family="Segoe UI, Tahoma, Geneva, Verdana, sans-serif" font-size="18" font-weight="600">
+    Poster Unavailable
+  </text>
+  <text x="150" y="315" text-anchor="middle" fill="rgba(255,255,255,0.6)" font-family="Segoe UI, Tahoma, Geneva, Verdana, sans-serif" font-size="12">
+    Check image source
+  </text>
+</svg>
